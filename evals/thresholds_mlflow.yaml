@@ -1,0 +1,10 @@
+# Thresholds for the synthetic MLflow golden set. Synthetic tickets are derived
+# from the docs, so these scores are optimistic. Set from the measured baseline.
+retrieval:
+  hit_rate_at_k: 0.80
+  mrr: 0.60
+end_to_end:
+  schema_valid_rate: 1.00
+  citation_valid_rate: 0.95
+  docs_gap_accuracy: 0.80
+  category_accuracy: 0.50
